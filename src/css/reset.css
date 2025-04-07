@@ -1,0 +1,9 @@
+*{ /*  O * é universal, ou seja todos os elementos do html serão aplicados */
+    margin: 0; 
+    padding: 0; /* espaçamento interno dos elementos */
+    box-sizing: border-box; /* largura e espaçamentos */
+}
+ul{
+    list-style: none; /* nenhum estilo na lista ul */
+}
+/* AQUI É O RESET DO CSS */

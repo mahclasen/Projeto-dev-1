@@ -1,0 +1,135 @@
+/* AGORA VAMOS COLOCAR O NOSSO ESTILO NO CSS */
+/* SEMPRE LINKAR NO HTML */
+
+body { /* aqui o fundo do corpo do body do html mudara o cor */
+     background-color: #000000;
+     overflow: hidden; /* Aqui tiramos todas as sobras da tela "rolagem do mouse".*/
+
+}
+
+/*Pseudo elemento ele cria um elemento fora do HTML*/
+
+main::after{
+    content: ""; /* precisa ter*/
+    position: fixed; /* posição fixa*/
+    top: 0; /* topo */
+    left: 0; /*na esqueda do top*/
+
+    min-height: 100vh; /* ocupa a tela toda*/
+    width: 80vh; /*ocupada a largura*/
+    background: linear-gradient(92deg,#000 25%, rgba(0, 0, 0, 0) 75%)no-repeat;
+    
+
+}
+
+/* Queremos estilizar todos os elementos do HTML que tenham a class personagem e que estejam dentro da class main .personagem é o seletor descendente.*/
+main .personagem { 
+    display: none; /* display seria a propiedade de visualizam da pagina e o none significa nenhum, ou seja todos estão escondidos. */
+
+    height: 100vh; /* Ocupe a altura da tela */
+    
+}
+
+/* Aqui dizemos que o elemento que tenha a class personagem e tambem a class selecionado no HTML por isso botamos juntos.  */
+
+main .personagem.selecionado {
+      display: block; /* Valor padrão para so o elemento 1 aparecer. os demais ficaram escondidos */
+}
+
+/* Aqui dizemos que o elemento que tenha a class imagem que estão dentro dentro de elementos que tenham a class persongaem por isso colocamos .imagem separado  */
+main .personagem .imagem {
+        width: 100%; /*eu quero que a imagem ocupe a largura de 100 da tela */
+        height: 100%; /* eu quero que a imagem ocupe a altura de 100 da tela */
+        object-fit: cover; /*Ele serve para a imagem se ajustar dentro da caixa "tela, celular etc", sem perder a qualidade. */
+}
+
+/*Vamos estilizar a class conteudo do HTML.*/
+.conteudo {
+    
+    position: absolute; /*Aqui colocamos o texto em cima onde podemos mover ele para onde a gente quiser*/
+    top: 0; /* Texto movimentado para o topo */
+    left: 120px; /*Texto espaçado para esquerda 120px*/
+    display: flex; /* Ele faz com que o Titulo fique a frente do texto */
+    flex-direction: column; /*Aqui colocamos o texto em baixo do outro*/
+    justify-content: center; /*Alinhar os elementos verticalmente no centro */
+    height: 100vh; /*ocupe a altura da tela*/
+    max-width: 380px; /*largura*/
+    z-index: 1; /*Aqui colocamos o posicionamento no eixo z é a profundidade das coisas, queremos que o conteudo fique por cima. */
+  
+}
+/*Vamos estilizar o nome do persogaem */
+.conteudo .nome-personagem {
+   
+    color: #ffffff; /*cor do texto*/
+    font-size: 48px;/* tamanho da fonte*/
+    font-family: "Secular One";/*Mudar a familia da fonte, importadas do google, la no HTML */
+    font-weight: 400;/* peso da fonte*/
+    margin-bottom: 20px;/*Adicionar um espaçamento entre os elementos "entre o titulo e texto" */
+}
+/*Estilar a descrição*/
+
+.conteudo .descricao {
+    background-color: ;
+    color: #ffffff;
+    font-family: "Rubick";
+    font-size: 16px;
+    line-height: 24px; /*Altura das linhas*/
+}
+
+/*  VAMOS ESTILIZAR OS BOTOES DO HTML*/
+
+.botoes{
+    background-color: rgba(0, 0, 0, 0.3 ); /* fundo dos botoes e o 0.3 opacidade */
+    position: fixed; /*consehuir deixar a posição fixa para depois movimentar. */
+    top: 0; /* gruda em cima esquerda*/
+    right: 0; /*gruda em cima na direita*/
+    width: 180px; /* largura dos botoes*/
+
+    display: flex; /* centralizar os botoes*/
+    flex-direction: column; /* para os botoes ficarem em baixo do outro */
+    align-items: center; /*centralizar os botoes horizontal*/
+    justify-content: center; /*centralizar os botoes */
+    min-height: 100vh;/* altura da tela "caixa de sapato"*/
+    gap: 16px;/*Para dar um espaçamento dos botoes*/
+
+}
+/*VAMOS ESTILIZAR OS OUTROS BOTOES DO HTLM*/
+
+.botoes .botao{ 
+    border: none; /*remover as bordas dos botoes*/
+    background-color: #000000; /*fundo dos botoes */
+    width: 90px; /*largura */
+    height: 90px; /*altura */
+    cursor: pointer; /*para passar o mouse e dar a função de clicar */
+    transition: transform 0.3s ease; /*faz uma animação de dar zoom ao clicar  */
+    border-radius: 50%; /*Deixar o raio da borda aredondada */
+}
+
+/*VAMOS ESTILIZAR OS OUTROS BOTOES DO HTML*/
+
+.botoes .botao ima{ /*dentro da tag botao tem uma com a tag imagem no html*/
+    border-radius: 50%; /*para a imagem ficar aredondada*/
+
+}
+/*CLASS BOTAO SELECIONADO LA NO HTML*/
+
+.botoes .botao.selecionado {
+    transform: scale(1.2); /*Para fazer a animação do zoom */
+    box-shadow: 0 0 10px #D9D9D9; /*Para dar uma sombra "como se fosse um led em volta"*/
+}
+/* cada botao selecionado tem seu cor*/
+.botoes .botao.cyberstorm.selecionado{
+    box-shadow: 0 0 10px #47FFC5;
+}
+.botoes .botao.codepixie.selecionado{
+    box-shadow: 0 0 10px #9747FF;
+}
+.botoes .botao.hexblade.selecionado{
+    box-shadow: 0 0 10px #FFA947;
+}
+.botoes .botao.neonpulse.selecionado{
+    box-shadow: 0 0 10px #E7309A;
+}
+.botoes .botao.coderbreaker.selecionado{
+    box-shadow: 0 0 10px #FFF047;
+}
