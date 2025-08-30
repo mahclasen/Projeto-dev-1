@@ -19,7 +19,7 @@
 
 /*console.log(document)*/ //console é a aba do navegador inspecionar, e o log é para imprimir a saida.
 const botoes = document.querySelectorAll('.botao'); /*Busque todos os seletores que tenham o .botao la do html */
-const personagens = document.querySelectorAll(".personagem");
+const personagens = document.querySelectorAll('.personagem');
 
 //OBJETIVO 1 e 2
 //passo 2 - adicionar a classe "selecionado" no botão que o usuário clicou.
@@ -30,18 +30,18 @@ botoes.forEach((botao, indice) => { /*Para cada item da minha lista de botoes pe
     botao.addEventListener("click", () => {
 
         // passo 3 - verificar se já existe um botão selecionado, se sim, devemos remover    a seleção dele 
-        const botaoSelecionado = document.querySelector(".botao.selecionado");//Aqui buscamos somente a class que tenha o botao e selecionado la no html.
-        botaoSelecionado.classList.remove("selecionado");//Aqui removemos o botao da class selecionada ao clicar em outro botao.
+        const botaoSelecionado = document.querySelector('.botao.selecionado');//Aqui buscamos somente a class que tenha o botao e selecionado la no html.
+        botaoSelecionado.classList.remove('selecionado');//Aqui removemos o botao da class selecionada ao clicar em outro botao.
 
        
-        botao.classList.add("selecionado");/*Aqui criamos outra class para clicar e selecionar os botoes do site*/
+        botao.classList.add('selecionado');/*Aqui criamos outra class para clicar e selecionar os botoes do site*/
         // OBJETIVO 2 -passo 3 - verificar se já exista um personagem selecionado, se sim, devemos remover  a seleção dele 
        
-        const personagemSelecionado = document.querySelector(".personagem.selecionado");
-        personagemSelecionado.classList.remove("selecionado");// Aqui removemos o personagem selecionado ao clicar em outro.
+        const personagemSelecionado = document.querySelector('.personagem.selecionado');
+        personagemSelecionado.classList.remove('selecionado');// Aqui removemos o personagem selecionado ao clicar em outro.
 
         // OBJETIVO 2 -passo 2 - adicionar a classe "selecionado" no personagem que o usuário selecionou
-        personagens[indice].classList.add("selecionado"); // criamos outra class para clicar e selecionar outro personagem
+        personagens[indice].classList.add('selecionado'); // criamos outra class para clicar e selecionar outro personagem
     });
 });
 
